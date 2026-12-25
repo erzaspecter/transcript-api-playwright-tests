@@ -1,6 +1,6 @@
 import { test, expect } from '@playwright/test';
 
-const API_BASE = 'https://api.voicescript.example.com';
+const API_BASE = 'https://api.transcripts.example.com';
 
 test.describe('POST /transcripts/process', () => {
   

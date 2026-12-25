@@ -1,7 +1,7 @@
 {
-  "name": "voicescript-qa-assessment",
+  "name": "transcript-api-playwright-tests",
   "version": "1.0.0",
-  "description": "QA Engineer Assessment for VoiceScript",
+  "description": "Playwright API and workflow tests for a transcript processing service",
   "scripts": {
     "test": "npx playwright test"
   },

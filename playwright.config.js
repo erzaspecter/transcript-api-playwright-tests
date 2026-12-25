@@ -6,6 +6,6 @@ export default defineConfig({
   retries: 0,
   reporter: 'html',
   use: {
-    baseURL: 'https://api.voicescript.example.com',
+    baseURL: 'https://api.transcripts.example.com',
   },
 });
